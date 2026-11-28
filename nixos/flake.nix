@@ -27,19 +27,19 @@
       url = "github:samestep/npc";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    quickshell = {
-      url = "github:quickshell-mirror/quickshell";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # quickshell = {
+    #   url = "github:quickshell-mirror/quickshell";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
     # caelestia-shell = {
     #   url = "github:caelestia-dots/shell";
     #   inputs.nixpkgs.follows = "nixpkgs";
     # };
-    dms = {
-      # url = "github:AvengeMedia/DankMaterialShell";
-      url = "github:duxlabs-dev/dux-shell/stable";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # dms = {
+    #   # url = "github:AvengeMedia/DankMaterialShell";
+    #   url = "github:duxlabs-dev/dux-shell/stable";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
     swww.url = "github:LGFae/swww";
     vicinae.url = "github:vicinaehq/vicinae?rev=e680237b019d13dcd600bd414ced00e28ac14809";
     bookokrat.url = "github:bugzmanov/bookokrat";
@@ -59,9 +59,9 @@
     catppuccin,
     zen-browser,
     npc,
-    quickshell,
+    # quickshell,
     # caelestia-shell,
-    dms,
+    # dms,
     swww,
     vicinae,
     bookokrat,
@@ -102,13 +102,13 @@
 
           # desktop
           # ./desktop/caelestia-shell
-          ./desktop/quickshell
+          # ./desktop/quickshell
           ./modules/home-manager/programs/wl-kbptr
           ./modules/home-manager/programs/lf
           ./modules/home-manager/programs/kitty
           ./modules/home-manager/programs/nm-applet     
           ./modules/home-manager/programs/blueman-applet
-          ./modules/home-manager/programs/hyprpolkitagent
+          # ./modules/home-manager/programs/hyprpolkitagent
           # ./modules/home-manager/programs/hypridle  # do not work on niri
           # ./modules/home-manager/programs/swayidle
           # ./modules/home-manager/programs/hyprlock
@@ -131,7 +131,7 @@
           ./modules/home-manager/programs/scrcpy
           ./modules/home-manager/programs/onlyoffice
           ./modules/home-manager/programs/bookokrat
-          # ./modules/home-manager/programs/foliate
+          ./modules/home-manager/programs/foliate
           ./modules/home-manager/programs/spicetify-nix
           ./modules/home-manager/programs/cava
           ./modules/home-manager/programs
@@ -146,7 +146,7 @@
       })
 
       ({ pkgs, ... }: {
-        environment.systemPackages = with pkgs; [ vim util-linux binutils pciutils inetutils ];
+        environment.systemPackages = with pkgs; [ vim util-linux libuuid binutils pciutils inetutils ];
       })
 
       # system configuration:

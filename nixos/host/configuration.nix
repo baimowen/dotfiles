@@ -43,10 +43,17 @@
   boot.loader.efi.canTouchEfiVariables = true;
   boot.loader.efi.efiSysMountPoint = "/boot";
   boot.kernelPackages = pkgs.linuxPackages_latest;  # use latest kernel, to prevent the copyfail
-  boot.kernelParams = [
+  boot.kernelParams = [  # cat /proc/cmdline to check the kernel params
     "amd_pstate=active"
+    # S2: suspend to idle | S3: suspend to RAM | S4: suspend to disk
+    # use `sudo dmesg | grep -i 'acpi.*supports\ss'` to
+    # check the supported suspend states,
+    # these are limited by hardware support.
+    # but thinkpad T14 gen1, supports: S0 S4 S5
     "mem_sleep_default=deep"
   ];
+  # S3(suspend, depends on the kernel parameters whether the system suspends to idle or ram): systemctl suspend
+  # S4(hibernate): systemctl hibernate
   boot.kernel.sysctl = {
     "vm.dirty_writeback_centisecs" = 6000;
     "vm.dirty_expire_centisecs" = 12000;

@@ -26,6 +26,7 @@
     pkgs.kdePackages.okular  # KDE document viewer
     pkgs.kdePackages.kdenlive
     pkgs.audacity
+    pkgs.folia-major
     pkgs.gimp
     pkgs.losslesscut-bin
     pkgs.qbittorrent-enhanced

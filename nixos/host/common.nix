@@ -86,8 +86,16 @@
   services.power-profiles-daemon.enable = true;
 
   # zram
+  # Conflict with S3(see configuration.nix boot.kernelParams)
+  # but you can create a swapfile and save memory data to the swapfile
+  # for using S4
   zramSwap.enable = true;
   zramSwap.memoryPercent = 50;
+
+  # swapfile
+  swapDevices = [
+    { device = "/var/lib/swapfile"; size = 8*1024; }
+  ];
   
   # notice service
   # services.dunst.enable = true;

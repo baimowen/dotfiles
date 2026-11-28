@@ -10,6 +10,10 @@ let
     #   opt = [];
     # };
     vimrcConfig.customRC = ''
+      " 解决kitty下vim内置终端alt组合键失效问题
+      set keyprotocol=
+      let &term = &term  
+
       set nocompatible
       set clipboard=unnamedplus  " 使用系统剪贴板作为默认寄存器
       set number          " 显示行号

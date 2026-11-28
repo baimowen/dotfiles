@@ -20,6 +20,7 @@
     pkgs.p7zip
     pkgs.unzip
     pkgs.tldr
+    pkgs.sqlite
     pkgs.jq
     pkgs.yq
     pkgs.njq  # Command-line JSON processor using nix as query language

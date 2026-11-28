@@ -39,6 +39,8 @@
   services.gvfs.package = pkgs.gvfs;
 
   programs.xwayland.enable = true;
+  programs.nautilus-open-any-terminal.enable = true;
+  programs.nautilus-open-any-terminal.terminal = pkgs.kitty;
 
   # environment.systemPackages = [];
 
