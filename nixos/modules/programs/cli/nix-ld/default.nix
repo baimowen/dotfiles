@@ -15,7 +15,7 @@
   # loader as specified in the environment variable NIX_LD. In
   # addition, it also accepts a colon-separated path from library
   # lookup paths in NIX_LD_LIBRARY_PATH. This environment variable
-  # is rewritten to LD_LIBRARY_PATH before passing execution to the 
+  # is rewritten to LD_LIBRARY_PATH before passing execution to the
   # actual ld. This allows you to specify additional libraries that
   # the executable needs to run.
 }

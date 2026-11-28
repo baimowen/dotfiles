@@ -106,16 +106,17 @@
           ./modules/home-manager/programs/wl-kbptr
           ./modules/home-manager/programs/lf
           ./modules/home-manager/programs/kitty
-          ./modules/home-manager/programs/nm-applet     
+          ./modules/home-manager/programs/nm-applet
           ./modules/home-manager/programs/blueman-applet
+          ./modules/home-manager/programs/swayidle
           # ./modules/home-manager/programs/hyprpolkitagent
           # ./modules/home-manager/programs/hypridle  # do not work on niri
           # ./modules/home-manager/programs/swayidle
           # ./modules/home-manager/programs/hyprlock
-          # ./modules/home-manager/programs/hyprlauncher  
+          # ./modules/home-manager/programs/hyprlauncher
           ./modules/home-manager/programs/vicinae
           ./modules/home-manager/programs/swww
-          # ./modules/home-manager/programs/swaync  # or dunst 
+          # ./modules/home-manager/programs/swaync  # or dunst
           # ./modules/home-manager/programs/mako
           ./modules/home-manager/programs/mpd
           ./modules/home-manager/programs/mpv

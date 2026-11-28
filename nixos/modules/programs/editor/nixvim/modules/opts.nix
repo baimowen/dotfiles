@@ -20,7 +20,7 @@
   wrap = false;                        # 不换行显示
 
   # -- 窗口 --
-  splitbelow = true;       # 新窗口在下面 
+  splitbelow = true;       # 新窗口在下面
 
   # -- 光标 --
   cursorline = true;       # 启动光标行高亮

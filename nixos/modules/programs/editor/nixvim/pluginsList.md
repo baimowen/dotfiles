@@ -17,7 +17,7 @@
 ### 插件列表
 
 * [Lazy.nvim ](https://github.com/folke/lazy.nvim)
-  
+
   插件管理器
 
 
@@ -28,7 +28,7 @@
   > [语言服务器协议（Language Server Protocol, LSP）](https://github.com/microsoft/language-server-protocol),对开发工具与语言服务器进程之间交换信息进行标准化
 
   * [nvim-treesitter ](https://github.com/nvim-treesitter/nvim-treesitter)
-  
+
     解析源码，生成语法树，提供基于语法树的的代码高亮
 
   * [mason.nvim ](https://github.com/mason-org/mason.nvim)
@@ -141,7 +141,7 @@
 
     - [x] 终端
 
-    - [x] ... 
+    - [x] ...
 
   * [lazydev.nvim ](https://github.com/folke/lazydev.nvim)
 

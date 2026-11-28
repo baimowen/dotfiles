@@ -18,8 +18,8 @@ done
 
 GREP="systemd-inhibit --what=${WHAT} sleep infinity"
 
-is_running() { 
-    pgrep -f -- "$GREP" > /dev/null 2>&1; 
+is_running() {
+    pgrep -f -- "$GREP" > /dev/null 2>&1;
 }
 
 start() {

@@ -84,7 +84,7 @@
     # "nvim/init.vim".source = config.lib.file.mkOutOfStoreSymlink "/path/to/init.vim";  # absolute path
   # };
 
- 
+
 
   # Home Manager can also manage your environment variables through
   # 'home.sessionVariables'. These will be explicitly sourced when using a

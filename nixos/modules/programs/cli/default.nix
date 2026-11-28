@@ -49,7 +49,7 @@
     pkgs.xdg-user-dirs  # use `xdg-user-dirs-update` to generate user directories like `~/Desktop`, `~/Documents`, etc.
 
     # de
-    # enable programs based on qt5/qt6 to 
+    # enable programs based on qt5/qt6 to
     # run in native wayland mode
     pkgs.qt5.qtwayland
     pkgs.qt6.qtwayland

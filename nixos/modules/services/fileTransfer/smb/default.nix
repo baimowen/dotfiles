@@ -58,7 +58,7 @@
       # chmod 777 /home/nix/shared
       mkdir -p /home/${username}/shared
       chmod 777 /home/${username}/shared
-      
+
       # 添加 SMB 用户
       if ! ${pkgs.samba}/bin/pdbedit -L | grep -q "^samba:"; then
         echo "Creating Samba user 'samba'"

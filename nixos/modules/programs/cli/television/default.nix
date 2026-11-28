@@ -4,7 +4,7 @@
   # 查看频道： tv list-channels
   # 更新频道： tv update-channels
   # 模糊搜索频道内容： tv <channel-name>
-  
+
   programs.television.enable = true;
   programs.television.enableBashIntegration = true;
 

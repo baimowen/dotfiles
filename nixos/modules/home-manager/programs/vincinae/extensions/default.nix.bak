@@ -1,7 +1,7 @@
 { lib, pkgs, ... }:
 
 {
-  imports = map 
+  imports = map
     (name: ./. + "/${name}")
     (builtins.filter
       (name:

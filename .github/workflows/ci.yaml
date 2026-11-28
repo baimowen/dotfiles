@@ -76,7 +76,7 @@ jobs:
 
       - name: push cachix
         run: |
-          cachix push baimowen-dotfiles $STORE_PATH          
+          cachix push baimowen-dotfiles $STORE_PATH
 
       - name: done
         run: |

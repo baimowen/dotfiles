@@ -1,7 +1,7 @@
 { config, lib, pkgs, inputs, ... }:
 
-{ 
-  imports = [ 
+{
+  imports = [
     # inputs.nixvim.homeModules.nixvim
     inputs.nixvim.nixosModules.nixvim
     # ./plugins/Lazy.nix

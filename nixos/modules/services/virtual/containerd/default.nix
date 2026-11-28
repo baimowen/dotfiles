@@ -8,7 +8,7 @@
       version = 2;
       root = "/var/lib/containerd";
       state = "/run/containerd";
-      # /etc/containerd/config.toml: 
+      # /etc/containerd/config.toml:
       # [plugins."io.containerd.cri.v1.images".registry.mirrors."docker.io"]
       #   endpoint: []
       plugins."io.containerd.grpc.v1.cri" = {

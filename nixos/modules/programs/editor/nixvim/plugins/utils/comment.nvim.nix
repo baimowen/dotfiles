@@ -9,10 +9,10 @@
           basic = true;   # 启用基础键绑定
           extra = true;   # 启用额外键绑定
         };
-        
+
         # 在注释和代码之间添加空格
         padding = true;
-        
+
         # 注释后光标保持原位
         sticky = true;
       };

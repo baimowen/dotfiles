@@ -21,22 +21,22 @@ def get_device_mac(line: str):
 
 if "Powered: yes" in run(["bluetoothctl", "show"]):
     out = run(["bluetoothctl", "devices", "Connected"])
-    
+
     if len(out) > 0:
         device_line = out.splitlines()[0]
         device_mac = get_device_mac(device_line)
         device_info = run(["bluetoothctl", "info", device_mac])
-        
+
         if "Icon: audio" in device_info: # An audio device, stop the music
             run(["playerctl", "pause"])
 
     run(["bluetoothctl", "power", "off"])
     run(["rfkill", "block", "bluetooth"])
 else:
-    run(["rfkill", "unblock", "bluetooth"]) 
+    run(["rfkill", "unblock", "bluetooth"])
     sleep(1)
     run(["bluetoothctl", "power", "on"])
-    
+
     device_mac = os.environ.get("BLUETOOTH_PREFERRED_DEV")
     prefered_f = os.path.expanduser(PREFERRED)
 
@@ -51,7 +51,7 @@ else:
 
         if not len(out_lines):
             exit(0)
-            
+
         device_mac = get_device_mac(out_lines[0])
 
     os.system(f"bluetoothctl connect {device_mac}")

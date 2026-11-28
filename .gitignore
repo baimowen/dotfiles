@@ -14,3 +14,4 @@ nixos/modules/home-manager/hm-switch.nix
 proxy.sh
 cachix.md
 nixos/modules/programs/cli/sops-nix/secrets/github_access_token.yaml
+remove_trailing_whitespace.sh

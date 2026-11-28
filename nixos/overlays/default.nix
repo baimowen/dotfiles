@@ -26,7 +26,7 @@ builtins.foldl' (acc: overlay:
 #     builtins.match ".*\\.nix" n != null &&
 #     !builtins.match "^_" n
 #   ) (builtins.attrNames dir);
-# 
+#
 #   loadOverlays =
 #     let
 #       overlay = import (./. + "/${name}");

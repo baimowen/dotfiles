@@ -35,14 +35,14 @@
         lxcConfig
       ];
     };
-    
+
     packages.${system} = {
       lxc = nixos-generators.lib.${system}.nixosGenerate {
         inherit system;
         modules = [ lxcConfig ];
         format = "lxc";
       };
-      
+
       lxc-tarball = self.nixosConfigurations.lxc-container.config.system.build.tarball;
       lxc-full = self.nixosConfigurations.lxc-container.config.system.build.lxcImage;
       default = self.packages.${system}.lxc;

@@ -9,7 +9,7 @@
 
     fzf.enable = true;
     fzf.flavor = "macchiato";
-    
+
     bat.enable = true;
     bat.flavor = "macchiato";
 

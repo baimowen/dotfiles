@@ -6,16 +6,16 @@
     nixpkgs.url = "github:nixos/nixpkgs/nixpkgs-unstable";
   };
 
-  outputs = { self, nixpkgs, ... } @ inputs: 
-  let 
-    supportedSystems = [ 
-      "x86_64-linux" 
-      "aarch64-linux" 
+  outputs = { self, nixpkgs, ... } @ inputs:
+  let
+    supportedSystems = [
+      "x86_64-linux"
+      "aarch64-linux"
     ];
     forEachSystem = nixpkgs.lib.genAttrs supportedSystems;
   in
   {
-    devShells = forEachSystem (system: 
+    devShells = forEachSystem (system:
       let
         pkgs = import nixpkgs { inherit system; };
       in {
@@ -36,7 +36,7 @@
 }
 
 # 更简单的版本
-#   outputs = { self, nixpkgs, ... }: 
+#   outputs = { self, nixpkgs, ... }:
 #   let
 #     system = "x86_64-linux";
 #     pkgs = import nixpkgs { inherit system; };

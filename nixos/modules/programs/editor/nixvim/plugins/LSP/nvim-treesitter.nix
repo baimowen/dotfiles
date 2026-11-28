@@ -7,7 +7,7 @@
   programs.nixvim.plugins.treesitter = {
     enable = true;
     package = pkgs.vimPlugins.nvim-treesitter;
-    
+
     # startup with nvim, not lazy load
     autoLoad = true;
 
@@ -37,7 +37,7 @@
       bash nix markdown json yaml toml
       vim vimdoc lua
       python c
-      html css javascript  
+      html css javascript
     ];
   };
 }

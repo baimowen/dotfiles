@@ -24,12 +24,12 @@
   #   .notification-row {
   #     outline: none;
   #   }
-  
+
   #   .notification-row:focus,
   #   .notification-row:hover {
   #     background: @noti-bg-focus;
   #   }
-  
+
   #   .notification {
   #     border-radius: 12px;
   #     margin: 6px 12px;

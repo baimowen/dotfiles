@@ -96,7 +96,7 @@
   swapDevices = [
     { device = "/var/lib/swapfile"; size = 8*1024; }
   ];
-  
+
   # notice service
   # services.dunst.enable = true;
   # services.dunst.enableWayland = true;

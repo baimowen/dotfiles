@@ -8,7 +8,7 @@
     "group/left" : {
         "orientation": "horizontal",
         "modules" : [
-            "hyprland/workspaces", 
+            "hyprland/workspaces",
 //            "niri/workspaces",
             "mpris"
         ]

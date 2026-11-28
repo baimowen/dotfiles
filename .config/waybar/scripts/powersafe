@@ -21,7 +21,7 @@ if [[ -v HYPRLAND_INSTANCE_SIGNATURE ]] && [ "$(id -u)" -ne 0 ]; then # We bette
     hyprctl eval "$LUA"
 fi
 
-# re-run as root, next cmmands require sudo  
+# re-run as root, next cmmands require sudo
 if [ "$(id -u)" -ne 0 ]; then
     if [[ -v HYPRLAND_INSTANCE_SIGNATURE ]]; then
         hyprctl eval "hl.exec_cmd('pkexec \"$0\"')"

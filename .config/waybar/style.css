@@ -19,17 +19,17 @@
 
 /* global paddings */
 #temperature,
-#bluetooth, 
-#battery, 
+#bluetooth,
+#battery,
 #memory,
 #mpris,
 #window,
-#cpu, 
+#cpu,
 #load {
     padding: 1px 7px;
 }
 
-#network, 
+#network,
 #tray {
     padding: 1px 6px;
 }
@@ -48,21 +48,21 @@
     padding: 0 7px 0 2px;
 }
 
-#workspaces, 
-#bluetooth, 
-#battery, 
-#memory, 
-#temperature, 
+#workspaces,
+#bluetooth,
+#battery,
+#memory,
+#temperature,
 #cpu,
 #mpris,
 #window,
 #load {
     margin: 0 3px;
-} 
+}
 
-#right, 
+#right,
 #left,
-#right-hidden-top, 
+#right-hidden-top,
 #left-hidden-top {
     padding: 2px 10px;
     border-radius: 15px;
@@ -94,17 +94,17 @@
 }
 
 #cpu.critical,
-#memory.critical, 
+#memory.critical,
 #battery.critical,
 #network.disabled,
-#temperature.critical, 
+#temperature.critical,
 #network.disconnected,
 #power-profiles-daemon.performance {
 	color: @red;
 }
 
 #cpu.warning,
-#memory.warning, 
+#memory.warning,
 #battery.warning,
 #temperature.warning {
 	color: @yellow;
@@ -127,7 +127,7 @@
     padding: 0 2px;
     margin: 0 3px;
 }
-/* 
+/*
 #workspaces button.empty:not(.active) {
     color: @inactive;
 } */

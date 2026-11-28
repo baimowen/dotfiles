@@ -89,7 +89,7 @@
       # bind H resize-pane -L 5
       # bind L resize-pane -R 5
       # default bindkeys:
-      # prefix + z  # switch the pane max/min 
+      # prefix + z  # switch the pane max/min
       # prefix + x  # close the pane
       # prefix + "  # split the pane horizontally
       # prefix + %  # split the pane vertically
@@ -135,7 +135,7 @@
       #     set -g @continuum-save-interval '15'
       #   '';
       # }
-    ];  
+    ];
   };
   home.packages = with pkgs; [ tmuxifier ];
   # home.file = {

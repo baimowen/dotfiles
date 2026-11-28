@@ -17,7 +17,7 @@
     enableSystemMonitoring = true;  # required dgop
     enableCalendarEvents = true;  # required khal
     enableAudioWavelength = true;  # required cava
-    plugins = {  # see: 
+    plugins = {  # see:
     };
   };
 

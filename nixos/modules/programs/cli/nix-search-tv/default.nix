@@ -5,7 +5,7 @@
   programs.nix-search-tv = {
     enable = true;
     enableTelevisionIntegration = true;
-    # fzf integration: 
+    # fzf integration:
     # alias ns="nix-search-tv print | fzf --preview 'nix-search-tv preview {}' --scheme history"
   };
 }

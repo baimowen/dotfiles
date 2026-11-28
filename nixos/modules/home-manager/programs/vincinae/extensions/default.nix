@@ -14,5 +14,5 @@ let
   importsList = map (name: ./. + "/${name}") files;
 in
 {
-  imports = importsList; 
+  imports = importsList;
 }

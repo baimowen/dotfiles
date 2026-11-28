@@ -4,7 +4,7 @@
   programs.bash = {
     enable = true;
     # blesh.enable = true;
-    # enableLsColors = true;  # enable extra colors in `ls` to show directory listings 
+    # enableLsColors = true;  # enable extra colors in `ls` to show directory listings
     enableCompletion = true;
     # interactiveShellInit = ''
     # '';
@@ -130,7 +130,7 @@
   #     set keymap vi-command
   #   '';
   # };
-  # 
+  #
   # system.activationScripts.createVimrc = ''
   #   if [ -d "/home/${username}" ]; then
   #     ln -sf /etc/bash/inputrc /home/${username}/.inputrc
