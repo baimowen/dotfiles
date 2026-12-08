@@ -32,7 +32,7 @@
         mv = "mv -i";
         rm = "rm -i";
         ls = "LC_COLLATE=C LC_CTYPE=en_US.UTF-8 ls -alh --group-directories-first --sort=name --color=auto";
-        grep = "grep -iE --color=auto";
+        grep = "grep -iE --color=auto --exclude-dir='.git'";
         # cat = "bat";
         his = "history";
         # df = "df -h";

@@ -1,10 +1,10 @@
 { inputs, pkgs, ... }:
 
 {
-  imports = [
-    inputs.vicinae.homeManagerModules.default
-    # ./extensions
-  ];
+  # imports = [
+  #   inputs.vicinae.homeManagerModules.default
+  #   ./extensions
+  # ];
 
   programs.vicinae = {
     enable = true;
@@ -42,7 +42,19 @@
         };
       };
     };
-    extensions = [
+    # https://docs.vicinae.com/nixos#configuring-with-home-manager
+    extensions = with inputs.vicinae-extensions.packages.${pkgs.stdenv.hostPlatform.system}; [
+      nix
+      # systemd
+      # dbus  # explore objects exposed by dbus using a pleasant and search-focused interface
+      podman
+      power-profile
+      # bluetooth
+      case-converter  # quickly convert text to different formatting styles
+      fuzzy-files  # requires: goldfish  # file search using fuzzy matching
+      nerdfonts  # utility to search and find nerdfont icons and add them to your clipboard (requires nerd font installed)
+      # reminders  # one-off and recurring reminders with natural-language dates on systemd linux
+      # Extension names can be found in the link below, it's just the folder names
       # (config.lib.vicinae.mkExtension {
       #   name = "";
       #   npmDepsHash = "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=";

@@ -25,7 +25,10 @@
   nixpkgs.config.allowUnfreePredicate = pkg:
     builtins.elem (lib.getName pkg) [
       "vscode"
-      "logstash"
+      "vscode-extension-mhutchie-git-graph"
+      "vscode-extension-ms-vscode-remote-remote-ssh"
+      "vscode-extension-ms-vscode-remote-remote-containers"
+      # "logstash"
       "steam"
       "steam-unwrapped"
     ];

@@ -15,7 +15,7 @@ in
       sixel = true;
       ignorecase = true;
 
-      ratios = [ 2 2 3 ];
+      ratios = [ 1 2 3 ];
       info = "size";
       shell = "${pkgs.bash}/bin/bash";
       shellopts = "-euo pipefail";

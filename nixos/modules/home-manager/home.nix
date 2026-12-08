@@ -103,6 +103,8 @@
   #  /etc/profiles/per-user/nix/etc/profile.d/hm-session-vars.sh
   #
   home.sessionVariables.EDITOR = lib.mkDefault "vim";
+  # check: pkexec echo hello
+  services.polkit-gnome.enable = true;
 
   # Let Home Manager install and manage itself.
   programs.home-manager.enable = true;

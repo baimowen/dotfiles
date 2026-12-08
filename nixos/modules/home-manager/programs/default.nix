@@ -11,6 +11,7 @@
     pkgs.yt-dlp
     # pkgs.visidata  # A terminal interface for exploring and arranging tabular data.
     pkgs.gitlogue
+    pkgs.polkit_gnome
     pkgs.imv
     pkgs.scrcpy
     pkgs.cpufetch
@@ -31,8 +32,8 @@
     pkgs.losslesscut-bin
     pkgs.qbittorrent-enhanced
     pkgs.lx-music-desktop
-    pkgs.spotify-player
-    pkgs.spotube
+    # pkgs.spotify-player
+    # pkgs.spotube
     pkgs.pipes
 
     # game

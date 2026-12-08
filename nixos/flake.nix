@@ -42,8 +42,12 @@
     # };
     swww.url = "github:LGFae/swww";
     vicinae.url = "github:vicinaehq/vicinae?rev=e680237b019d13dcd600bd414ced00e28ac14809";
+    vicinae-extensions = {
+      url = "github:vicinaehq/extensions";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     bookokrat.url = "github:bugzmanov/bookokrat";
-    spicetify-nix.url = "github:Gerg-L/spicetify-nix";
+    # spicetify-nix.url = "github:Gerg-L/spicetify-nix";
   };
 
   outputs = {
@@ -64,8 +68,9 @@
     # dms,
     swww,
     vicinae,
+    vicinae-extensions,
     bookokrat,
-    spicetify-nix,
+    # spicetify-nix,
     ...
   } @ inputs: let
 
@@ -133,7 +138,7 @@
           ./modules/home-manager/programs/onlyoffice
           ./modules/home-manager/programs/bookokrat
           ./modules/home-manager/programs/foliate
-          ./modules/home-manager/programs/spicetify-nix
+          # ./modules/home-manager/programs/spicetify-nix
           ./modules/home-manager/programs/cava
           ./modules/home-manager/programs
         ];

@@ -56,6 +56,7 @@
     spice-protocol  # SPICE protocol headers
     virglrenderer   # Virtual GPU support
     waydroid-helper # User-friendly way to configure Waydroid and install extensions, including Magisk and ARM translation
+    waydroid-nftables
     guestfs-tools  # Extra tools for accessing and modifying virtual machine disk images
   ];
 

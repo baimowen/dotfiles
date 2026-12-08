@@ -31,6 +31,7 @@ let
 
       set cursorline    " 高亮当前行
       set cursorcolumn  " 高亮当前列
+      highlight CursorColumn ctermbg=DarkGrey ctermfg=NONE
       syntax on
       " filetype plugin indent on
       " set laststatus=2                                              " 始终显示状态栏

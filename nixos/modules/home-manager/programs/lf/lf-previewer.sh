@@ -54,7 +54,7 @@ case "$mime_type" in
     ;;
 
   # compressed files
-  application/x-7z-compressed) 7z l "$file" | awk '
+  application/x-7z-compressed) 7z l -ba "$file" | awk '
     /^-{19} -{5} -{12} -{12}  -{24}$/ {
       count++
       if (count == 1) header_sep = nr
