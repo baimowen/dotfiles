@@ -1,25 +1,18 @@
-### Description
+# USAGE
 
-This is a NixOS Python development environment.
-
-### Usage
-
-First, create a folder and write into .envrc
+environment:
 
 ```shell
-mkdir testProject
-echo -e "source ../.envrc.lib\nuse flake\nuse_project_venv"
+nix flake lock
+nix develop --no-pure-eval
+exit
+devenv inputs add nixpkgs-python github:cachix/nixpkgs-python
+devenv allow
 ```
 
-Next, enter the project directory and run `direnv allow`
+virtual environment
 
-```shell
-cd testProject
-direnv allow
-```
-
-Finally, install the third-party libraries or modules you need and start developing.
-
-```python
-uv pip install <packages>
-```
+1. cd python/
+2. mk stru
+3. uv init && uv venv / uv sync --all-group
+4. enjoy

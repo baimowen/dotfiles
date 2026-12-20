@@ -1,13 +1,17 @@
 {
-  # nix develop
-  description = "A Nix-flake based Python development environment";
+  # nix develop --no-pure-eval
+  description = "A very basic flake";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixpkgs-unstable";
+    nixpkgs.url = "github:nixos/nixpkgs?ref=nixos-unstable";
+    devenv = {
+      url = "github:cachix/devenv";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    nixpkgs-python.url = "github:cachix/nixpkgs-python";
   };
 
-  outputs = { self, nixpkgs, ... } @ inputs:
-  let
+  outputs = { self, nixpkgs, devenv, nixpkgs-python, ... } @ inputs: let
     supportedSystems = [
       "x86_64-linux"
       "aarch64-linux"
@@ -15,42 +19,14 @@
     forEachSystem = nixpkgs.lib.genAttrs supportedSystems;
   in
   {
-    devShells = forEachSystem (system:
-      let
-        pkgs = import nixpkgs { inherit system; };
-      in {
-        default = pkgs.mkShellNoCC {
-          packages = with pkgs; [
-            python311
-            python311Packages.pip
-            uv
-          ];
-
-        shellHook = ''
-          echo "python devShell ready!"
-        '';
-        };
-      }
-    );
+    devShells = forEachSystem (system: let
+      pkgs = nixpkgs.legacyPackages.${system};
+    in
+    {
+      default = devenv.lib.mkShell {
+        inherit inputs pkgs;
+        modules = [ ./devenv.nix ];
+      };
+    });
   };
 }
-
-# 更简单的版本
-#   outputs = { self, nixpkgs, ... }:
-#   let
-#     system = "x86_64-linux";
-#     pkgs = import nixpkgs { inherit system; };
-#   in {
-#     devShells.${system}.default = pkgs.mkShell {
-#       packages = with pkgs; [
-#         python311
-#         python311Packages.pip
-#         uv
-#       ];
-
-#       shellHook = ''
-#         echo "🐍 Python devShell ready!"
-#       '';
-#     };
-#   };
-# }

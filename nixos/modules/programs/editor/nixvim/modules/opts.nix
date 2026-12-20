@@ -1,7 +1,7 @@
 {
   # -- 寄存器 --
   clipboard = "unnamedplus";  # 使用系统剪贴板作为默认寄存器
-  undofile = true;            # 启用持久撤销
+  # undofile = true;            # 启用持久撤销
 
   # -- 行号 --
   number = true;           # 显示行号
@@ -24,4 +24,5 @@
 
   # -- 光标 --
   cursorline = true;       # 启动光标行高亮
+  cursorcolumn = true;     # 光标列高亮
 }

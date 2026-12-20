@@ -1,0 +1,35 @@
+save_dir = "~/Pictures/Screenshots"
+
+[gui]
+appearance = "system"   # "system" / "light" / "dark"，同时控制工作台与截图编辑工具栏
+
+# [font]
+# en = "Noto Sans"         # 英文字体家族名，省略则跟随系统
+# zh = "Noto Sans CJK SC"  # 中文字体家族名，省略则跟随系统
+
+[niri]
+border_width = "auto"   # "auto" 或非负逻辑像素数值（如 0、4、2.5）
+include_border = true   # true 默认含完整边框；false 默认纯窗口内容，均可用滚轮切换另一档
+
+[ocr]
+# 工具栏 OCR 按钮默认隐藏；配置 command 或 socket 后出现，Babry 本身不内置 OCR 模型。
+# command = ["tesseract", "{image}", "stdout", "-l", "chi_sim+eng", "--psm", "6"]
+# socket = "/run/user/1000/babry-ocr.sock"
+# input = "file"        # "file"（默认，支持 {image} 或追加临时 PNG） / "stdin"
+# format = "auto"       # "auto"（默认，优先尝试 JSON） / "json" / "text"
+# timeout_ms = 3000  # 单次 OCR 请求总超时（毫秒）
+autostart = false     # 设为 false 可关闭 OCR 随 Babry 启动
+# 自定义后台示例，识别命令 command 或 socket 仍需单独设置
+# start_command = "systemctl --user start my-ocr.service"
+# kill_command = "systemctl --user stop my-ocr.service"
+# status_command = "systemctl --user is-active --quiet my-ocr.service"
+# after_copy = "keep"   # "keep"（复制后保留可选文本） / "close"
+# pip_mirror = "https://pypi.tuna.tsinghua.edu.cn/simple"     # PyPI 镜像（可选，仅支持 https://）
+# pytorch_mirror = "https://mirror.nju.edu.cn/pytorch/whl"    # PyTorch wheel 镜像（可选，仅支持 https://）
+# hf_mirror = "https://hf-mirror.com"                         # HuggingFace 模型镜像（可选，仅支持 https://）
+
+# 各工具独立像素范围与默认值（支持 rectangle/square/circle/line/arrow/shape/pen/text/number/mosaic/blur/eraser/highlighter）：
+# [tools.eraser]
+# min = 4
+# max = 160
+# default = 24

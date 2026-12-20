@@ -4,6 +4,7 @@
   environment.systemPackages = [
     pkgs.nix-index  # search on nixpkgs which command in packages (nix-locate bin/command)
     pkgs.nix-prefetch-git
+    pkgs.openssl
     pkgs.gnugrep
     pkgs.grex
     pkgs.gnused
@@ -18,7 +19,9 @@
     pkgs.lsof
     pkgs.xz
     pkgs.p7zip
+    pkgs.p7zip-rar
     pkgs.unzip
+    pkgs.unrar-free
     pkgs.tldr
     pkgs.sqlite
     pkgs.jq
@@ -40,12 +43,13 @@
     pkgs.pv  # pipe viewer
     pkgs.nmap
     pkgs.tcpdump
-    pkgs.w3m
-    pkgs.obscura  # Headless browser for AI agents and web scraping
+    pkgs.timg
     pkgs.ueberzugpp  # terminal image viewer
     # pkgs.wl-kbptr  # see: https://github.com/moverest/wl-kbptr
     pkgs.wlrctl  # move pointer
-    pkgs.pdf-cli  # terminal pdf/epub viewer
+    # pkgs.pdf-cli  # terminal pdf/epub viewer
+    # pkgs.w3m
+    # pkgs.obscura  # Headless browser for AI agents and web scraping
     pkgs.xdg-user-dirs  # use `xdg-user-dirs-update` to generate user directories like `~/Desktop`, `~/Documents`, etc.
 
     # de
@@ -65,9 +69,10 @@
     pkgs.clipse  # clipboard manager(tui)
 
     # screenshot / screen recorder
-    pkgs.grim  # screenshot utility for wayland
-    pkgs.slurp  # select a region in a wayland compositor
-    pkgs.gradia  # screenshot editor and annotator for wayland
+    # pkgs.grim  # screenshot utility for wayland
+    # pkgs.slurp  # select a region in a wayland compositor
+    # pkgs.gradia  # screenshot editor and annotator for wayland
+    pkgs.snipaste
     pkgs.wf-recorder  # recorder for wayland
 
     # background manager

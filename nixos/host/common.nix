@@ -57,7 +57,7 @@
   hardware.graphics.enable = true;
   hardware.graphics.enable32Bit = true;
   # check: nix-shell -p libva --run vainfo
-  extraPackages = with pkgs; [ mesaa ];
+  extraPackages = with pkgs; [ mesaa libva-utils ];
   # services.xserver.enable = true;
   # services.xserver.videoDrivers = [ "amdgpu" ];
   # environment.systemPackages = with pkgs; [ mesa-demos ];

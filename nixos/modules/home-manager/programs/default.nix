@@ -3,11 +3,12 @@
 {
   home.packages = [
     # uitls
+    pkgs.moreutils
     pkgs.perl
     pkgs.fd
     pkgs.shc
     pkgs.bat
-    pkgs.unzip
+    pkgs.unp
     pkgs.yt-dlp
     # pkgs.visidata  # A terminal interface for exploring and arranging tabular data.
     pkgs.gitlogue

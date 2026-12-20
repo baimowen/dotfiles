@@ -12,4 +12,5 @@
     #   listenAddress = "0.0.0.0";
     # };
   };
+  environment.systemPackages = with pkgs; [ podman-compose ];
 }
